@@ -1,6 +1,6 @@
 [
   {
-    "id": "auto-1798866698467-qjxckj3hj",
+    "id": "auto-1798895464084-idbnzuimn",
     "slug": "bandes-elastiques-fitness-set-premium",
     "name": {
       "fr": "Bandes Élastiques Fitness Set Premium",
@@ -65,17 +65,17 @@
     },
     "autoImport": {
       "imported": true,
-      "importDate": "2027-01-02T05:11:38.467Z",
+      "importDate": "2027-01-02T13:11:04.085Z",
       "source": "amazon",
-      "externalId": "AMZ-1798866698467-1",
+      "externalId": "AMZ-1798895464084-1",
       "salesRank": 1,
       "commission": 4
     },
-    "createdAt": "2027-01-02T05:11:38.467Z",
-    "updatedAt": "2027-01-02T05:11:38.467Z"
+    "createdAt": "2027-01-02T13:11:04.085Z",
+    "updatedAt": "2027-01-02T13:11:04.085Z"
   },
   {
-    "id": "auto-1798866698467-7385iqyss",
+    "id": "auto-1798895464085-dfunp48yb",
     "slug": "whey-protein-isolate-1kg-chocolat",
     "name": {
       "fr": "Whey Protein Isolate 1kg Chocolat",
@@ -142,17 +142,17 @@
     },
     "autoImport": {
       "imported": true,
-      "importDate": "2027-01-02T05:11:38.467Z",
+      "importDate": "2027-01-02T13:11:04.085Z",
       "source": "myprotein",
-      "externalId": "MP-1798866698467-1",
+      "externalId": "MP-1798895464084-1",
       "salesRank": 1,
       "commission": 12
     },
-    "createdAt": "2027-01-02T05:11:38.467Z",
-    "updatedAt": "2027-01-02T05:11:38.467Z"
+    "createdAt": "2027-01-02T13:11:04.085Z",
+    "updatedAt": "2027-01-02T13:11:04.085Z"
   },
   {
-    "id": "auto-1798866698467-1t48hi4dj",
+    "id": "auto-1798895464085-kn2xn906w",
     "slug": "tapis-yoga-antiderapant-premium-6mm",
     "name": {
       "fr": "Tapis Yoga Antidérapant Premium 6mm",
@@ -217,17 +217,17 @@
     },
     "autoImport": {
       "imported": true,
-      "importDate": "2027-01-02T05:11:38.467Z",
+      "importDate": "2027-01-02T13:11:04.085Z",
       "source": "amazon",
-      "externalId": "AMZ-1798866698467-2",
+      "externalId": "AMZ-1798895464084-2",
       "salesRank": 3,
       "commission": 4
     },
-    "createdAt": "2027-01-02T05:11:38.467Z",
-    "updatedAt": "2027-01-02T05:11:38.467Z"
+    "createdAt": "2027-01-02T13:11:04.085Z",
+    "updatedAt": "2027-01-02T13:11:04.085Z"
   },
   {
-    "id": "auto-1798866698467-0csp5ic2t",
+    "id": "auto-1798895464085-0d7b9f5ze",
     "slug": "creatine-monohydrate-micronisee-500g",
     "name": {
       "fr": "Créatine Monohydrate Micronisée 500g",
@@ -291,17 +291,17 @@
     },
     "autoImport": {
       "imported": true,
-      "importDate": "2027-01-02T05:11:38.467Z",
+      "importDate": "2027-01-02T13:11:04.085Z",
       "source": "myprotein",
-      "externalId": "MP-1798866698467-2",
+      "externalId": "MP-1798895464084-2",
       "salesRank": 2,
       "commission": 10
     },
-    "createdAt": "2027-01-02T05:11:38.467Z",
-    "updatedAt": "2027-01-02T05:11:38.467Z"
+    "createdAt": "2027-01-02T13:11:04.085Z",
+    "updatedAt": "2027-01-02T13:11:04.085Z"
   },
   {
-    "id": "auto-1798866698467-gcw9wh57o",
+    "id": "auto-1798895464085-1wzzdr0p9",
     "slug": "montre-sport-gps-multisport",
     "name": {
       "fr": "Montre Sport GPS Multisport",
@@ -366,13 +366,13 @@
     },
     "autoImport": {
       "imported": true,
-      "importDate": "2027-01-02T05:11:38.467Z",
+      "importDate": "2027-01-02T13:11:04.085Z",
       "source": "amazon",
-      "externalId": "AMZ-1798866698467-3",
+      "externalId": "AMZ-1798895464084-3",
       "salesRank": 5,
       "commission": 3
     },
-    "createdAt": "2027-01-02T05:11:38.467Z",
-    "updatedAt": "2027-01-02T05:11:38.467Z"
+    "createdAt": "2027-01-02T13:11:04.085Z",
+    "updatedAt": "2027-01-02T13:11:04.085Z"
   }
 ]
